@@ -9,22 +9,19 @@
     "dev-server": "webpack-dev-server --config webpack.config.dev.js",
     "test": "jest --clearCache && jest test --coverage --verbose --config=jest.config.js",
     "watch": "jest --clearCache && jest test --coverage --watch",
-    "eslint": "eslint \"src/**/*.js\" \"src/**/*.jsx\" \"test/**/*.js\"",
-    "snyk-protect": "snyk protect",
-    "prepare": "npm run snyk-protect"
+    "eslint": "eslint \"src/**/*.js\" \"src/**/*.jsx\" \"test/**/*.js\""
   },
   "author": "Jonathan Liaw",
   "license": "ISC",
   "dependencies": {
     "classnames": "^2.2.6",
-    "lodash": "^4.17.15",
+    "lodash": "^4.17.21",
     "mobx": "^3.6.2",
     "mobx-react": "^4.4.3",
     "prop-types": "^15.6.2",
     "react": "^16.6.3",
     "react-dom": "^16.6.3",
-    "shortid": "^2.2.14",
-    "snyk": "^1.316.1"
+    "shortid": "^2.2.14"
   },
   "directories": {
     "test": "test"
@@ -72,6 +69,5 @@
     "webpack": "^4.26.1",
     "webpack-cli": "^3.1.2",
     "webpack-dev-server": ">=3.1.11"
-  },
-  "snyk": true
+  }
 }
